@@ -3505,3 +3505,353 @@ h3 {
         font-size: 1.2rem;
     }
 }
+
+/* ===========================
+   CONGO ENERGY FUND PAGES
+   (congo-energy-fund.html, investment-criteria.html)
+   =========================== */
+
+.fund-hero {
+    position: relative;
+    background: linear-gradient(135deg, rgba(31, 90, 76, 0.80) 0%, rgba(30, 58, 138, 0.55) 100%),
+                url('economy.jpeg');
+    background-size: cover;
+    background-position: center;
+    min-height: 560px;
+}
+
+.fund-hero-short {
+    min-height: 380px;
+}
+
+.fund-hero .hero-content h1 {
+    font-size: 2.75rem;
+    line-height: 1.2;
+}
+
+.fund-hero .hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.fund-eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem !important;
+    font-weight: 600;
+    color: var(--accent-gold);
+    margin-bottom: 1rem !important;
+}
+
+.fund-stats {
+    background: var(--primary-dark-green);
+    color: var(--white);
+    padding: 40px 20px;
+}
+
+.fund-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.fund-stat-number {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--accent-gold);
+    white-space: nowrap;
+}
+
+.fund-stat-label {
+    font-weight: 600;
+    margin: 0.25rem 0 0.5rem;
+}
+
+.fund-stat p {
+    font-size: 0.85rem;
+    opacity: 0.85;
+    line-height: 1.5;
+}
+
+.fund-section {
+    padding: 80px 20px;
+}
+
+.fund-section h2 {
+    font-size: 2.2rem;
+    color: var(--primary-dark-green);
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.fund-alt {
+    background: var(--light-gray);
+}
+
+.fund-narrow {
+    max-width: 920px;
+}
+
+.fund-narrow > p {
+    font-size: 1.08rem;
+    color: var(--medium-gray);
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+}
+
+.fund-subhead {
+    text-align: center;
+    color: var(--primary-dark-green);
+    margin: 3rem 0 1.5rem;
+    font-size: 1.6rem;
+}
+
+.fund-two-col {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.fund-grid-3,
+.fund-grid-4 {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.fund-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.fund-grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+.fund-card,
+.fund-person {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 1.75rem;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.fund-section:not(.fund-alt) .fund-card {
+    background: var(--light-gray);
+    box-shadow: none;
+}
+
+.fund-card h3,
+.fund-card h4,
+.fund-person h4 {
+    color: var(--primary-dark-green);
+    margin-bottom: 0.6rem;
+}
+
+.fund-card p,
+.fund-person p {
+    color: var(--medium-gray);
+    line-height: 1.65;
+    font-size: 0.97rem;
+}
+
+.fund-icon {
+    font-size: 1.6rem;
+    color: var(--accent-teal);
+    margin-bottom: 0.9rem;
+    display: block;
+}
+
+.fund-role {
+    color: var(--accent-teal) !important;
+    font-weight: 600;
+    font-size: 0.88rem !important;
+    margin-bottom: 0.6rem;
+}
+
+.fund-placeholder {
+    text-align: center;
+    border: 2px dashed rgba(45, 122, 106, 0.3);
+    box-shadow: none;
+}
+
+.fund-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+}
+
+.fund-step {
+    position: relative;
+    background: var(--light-gray);
+    border-radius: 12px;
+    padding: 2.75rem 1.5rem 1.5rem;
+}
+
+.fund-step h4 {
+    color: var(--primary-dark-green);
+    margin-bottom: 0.6rem;
+}
+
+.fund-step p {
+    color: var(--medium-gray);
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.fund-center {
+    text-align: center;
+    margin-top: 2.5rem;
+}
+
+.fund-quote {
+    background: var(--primary-dark-green);
+    color: var(--white);
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.fund-quote i {
+    font-size: 2rem;
+    color: var(--accent-gold);
+    margin-bottom: 1rem;
+}
+
+.fund-quote blockquote {
+    font-size: 1.3rem;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+.fund-quote-author {
+    margin-top: 1.25rem;
+    font-weight: 700;
+    color: var(--accent-gold) !important;
+    opacity: 1 !important;
+}
+
+.fund-contact-intro {
+    text-align: center;
+    max-width: 760px;
+    margin: -2rem auto 2.5rem;
+    opacity: 0.92;
+}
+
+.fund-select {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 5px;
+    font-family: var(--font-family);
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: var(--medium-gray);
+}
+
+.fund-disclaimer {
+    font-size: 0.8rem;
+    opacity: 0.7 !important;
+    max-width: 860px;
+    margin: 0.75rem auto 0;
+    line-height: 1.6;
+}
+
+/* Investment criteria */
+.fund-criterion {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    padding: 2rem 0;
+    border-bottom: 1px solid #e3e3e3;
+}
+
+.fund-criterion:last-child {
+    border-bottom: none;
+}
+
+.fund-criterion-icon {
+    flex: 0 0 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent-teal) 0%, var(--primary-green) 100%);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+.fund-criterion h3 {
+    color: var(--primary-dark-green);
+    font-size: 1.35rem;
+    margin-bottom: 0.5rem;
+}
+
+.fund-criterion p {
+    color: var(--medium-gray);
+    line-height: 1.8;
+    font-size: 1.03rem;
+}
+
+.fund-lists {
+    display: grid;
+    gap: 2rem;
+}
+
+.fund-list-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.fund-list-card h3 {
+    margin-bottom: 1.25rem;
+    font-size: 1.3rem;
+}
+
+.fund-yes h3 { color: var(--primary-green); }
+.fund-no h3 { color: #a6452f; }
+
+.fund-list-2col {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem 2rem;
+}
+
+.fund-list-2col li {
+    position: relative;
+    padding-left: 1.4rem;
+    color: var(--medium-gray);
+}
+
+.fund-list-2col li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent-teal);
+}
+
+.fund-no .fund-list-2col li::before {
+    background: #a6452f;
+}
+
+@media (max-width: 1024px) {
+    .fund-stats-grid { grid-template-columns: repeat(3, 1fr); }
+    .fund-grid-4,
+    .fund-steps { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .fund-hero .hero-content h1 { font-size: 2rem; }
+    .fund-stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .fund-two-col,
+    .fund-grid-3,
+    .fund-grid-4,
+    .fund-steps,
+    .fund-list-2col { grid-template-columns: 1fr; }
+    .fund-section { padding: 60px 20px; }
+    .fund-section h2 { font-size: 1.7rem; }
+    .fund-stat-number { white-space: normal; }
+}
